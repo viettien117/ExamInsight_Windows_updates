@@ -6,7 +6,10 @@
     <description>Auto-update feed for ExamInsight</description>
     <language>vi</language>
 
-    <item><title>Version 1.1.10</title><pubDate>Tue, 15 Dec 2026 12:02:29 +0700</pubDate><sparkle:version>1.1.10</sparkle:version><description><![CDATA[
+    <item><title>Version 1.1.11</title><pubDate>Tue, 15 Dec 2026 14:58:06 +0700</pubDate><sparkle:version>1.1.11</sparkle:version><description><![CDATA[
+        <h3>Version 1.1.11</h3>
+        <p>Bảng phân tích câu hỏi hiện đủ số thứ tự câu. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
+      ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_Windows_updates/releases/download/v1.1.11/ExamInsight-1.1.11-x64.msi" length="45088909" type="application/octet-stream" sparkle:version="1.1.11" sparkle:os="windows" sparkle:edSignature="/MHNyqmjJuo5AunPBaWqO6khySf320JH1ZsJBxZmMWkwqGm9LwrdkPH0Ip7upWtqpD/H4nIpQfZbh2ZAmSi7BQ==" /></item><item><title>Version 1.1.10</title><pubDate>Tue, 15 Dec 2026 12:02:29 +0700</pubDate><sparkle:version>1.1.10</sparkle:version><description><![CDATA[
         <h3>Version 1.1.10</h3>
         <p>Kéo ranh giới tiêu đề để đổi độ rộng cột như Excel; bảng kết quả gọn và rõ hơn. • Nâng cấp trải nghiệm người dùng, sửa lỗi nhỏ.</p>
       ]]></description><enclosure url="https://github.com/viettien117/ExamInsight_Windows_updates/releases/download/v1.1.10/ExamInsight-1.1.10-x64.msi" length="45097101" type="application/octet-stream" sparkle:version="1.1.10" sparkle:os="windows" sparkle:edSignature="XlvO+yyJVbjIzIBFZHPIc/aZPWEKpYzA7J0nCVXXlvwraqJGRPfnFu0lmha1KMdQA3gAD4RK+M6u+gMWnACMAA==" /></item><item><title>Version 1.1.9</title><pubDate>Sun, 13 Dec 2026 14:55:31 +0700</pubDate><sparkle:version>1.1.9</sparkle:version><description><![CDATA[
